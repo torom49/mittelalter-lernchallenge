@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141629">
+  <title>MITTELALTER – Deine Lernchallenge</title>
+  <link rel="icon" href="./assets/wappen.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./data/cards.js"></script>
+  <script defer src="./data/questions.js"></script>
+  <script defer src="./js/atlas.js"></script>
+  <script defer src="./js/atlas-ui.js"></script>
+  <script defer src="./js/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#start" aria-label="Mittelalter – Startseite"><img src="./assets/wappen.svg" alt=""><b>Mittelalter</b></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#start">Start</a><a href="#karten">Lernkarten</a><a href="#quiz">Quiz</a><a href="#atlas">Atlas</a>
+    </nav>
+    <button id="full" aria-label="Vollbild umschalten" title="Vollbild umschalten" hidden>⛶</button>
+  </header>
+  <aside class="rotate"><span aria-hidden="true">⤵</span> Dreh dein Handy ins Querformat – dann kann dein Mittelalter-Abenteuer beginnen!</aside>
+  <main id="app"></main>
+  <dialog id="modal" aria-labelledby="modal-title"><form method="dialog"><button class="close" aria-label="Schließen">×</button></form><section id="modal-body"></section></dialog>
+</body>
+</html>
